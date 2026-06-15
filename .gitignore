@@ -1,0 +1,22 @@
+# === Datasets ===
+# Ignores your large training and testing MRI folders
+Testing/
+Training/
+
+# === Loose Test Images ===
+# Ignores the individual sample images in your root folder
+Te-gl_0015.jpg
+Te-meTr_0001.jpg
+Te-noTr_0004.jpg
+Te-piTr_0003.jpg
+
+# === Python & Notebooks ===
+# Ignores temporary notebook checkpoints and compiled python files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# === OS Files ===
+# Ignores system-specific files (like folder icon caches)
+.DS_Store
+Thumbs.db
